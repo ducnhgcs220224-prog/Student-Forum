@@ -1,0 +1,48 @@
+
+blockquote {
+    display: flex;                
+    justify-content: space-between; 
+    align-items: center;           
+    
+    padding: 1.5em 1em;            
+    margin: 0;                   
+    border-bottom: 1px solid #eee; 
+}
+
+
+blockquote p {
+    flex-grow: 1;          
+    padding-right: 1em;     
+    margin: 0;              
+}
+
+blockquote p a[href*="editjoke.php"] {
+    margin-left: 0.5em;
+    font-weight: bold;
+    text-decoration: none;
+    color: #403A5F; 
+}
+blockquote p a[href*="editjoke.php"]:hover {
+    text-decoration: underline;
+}
+
+
+blockquote form {
+    margin: 0;             
+    flex-shrink: 0;        
+}
+
+blockquote input[type="submit"] {
+    background-color: #f0f0f0; 
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 0.5em 1em;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-left: 0; 
+}
+
+blockquote input[type="submit"]:hover {
+    background-color: #e0e0e0;
+}
